@@ -1,6 +1,6 @@
 These are some online references about default method usage. It is highly debated what to use default methods for, whether interfaces with default methods are to be treated as traits--, or strictly for defining default behavior destined to be overridden.
 
-The following questions answered by Brian Goetz help in shedding some light onwhat the original designers of the feature thought about these questions and what they think about how default methods are to be used in an idiomatic way.
+The following questions answered by Brian Goetz help in shedding some light on what the original designers of the feature thought about these questions and what they think about how default methods are to be used in an idiomatic way.
 
 ## Are interfaces with default methods traits?
 https://stackoverflow.com/a/28684917/205318
